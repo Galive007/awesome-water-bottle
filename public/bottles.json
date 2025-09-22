@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Classic",
+    "capacity": "500 ml",
+    "material": "Plastic",
+    "price": 5,
+    "color": "Blue",
+    "weight": 120,
+    "lifespan": "1 year",
+    "canHold": "Cold only",
+    "image": "https://via.placeholder.com/150x200?text=AquaPure+Classic"
+  },
+  {
+    "id": 2,
+    "name": "HydroMax Pro",
+    "capacity": "1 L",
+    "material": "Stainless",
+    "price": 18,
+    "color": "Black",
+    "weight": 350,
+    "lifespan": "5 years",
+    "canHold": "Hot & Cold",
+    "image": "https://via.placeholder.com/150x200?text=HydroMax+Pro"
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Bamboo",
+    "capacity": "750 ml",
+    "material": "Glass/Bamboo",
+    "price": 22,
+    "color": "Transparent",
+    "weight": 400,
+    "lifespan": "3 years",
+    "canHold": "Cold only",
+    "image": "https://via.placeholder.com/150x200?text=EcoSip+Bamboo"
+  },
+  {
+    "id": 4,
+    "name": "ChillMate Frost",
+    "capacity": "600 ml",
+    "material": "Plastic",
+    "price": 8,
+    "color": "White",
+    "weight": 140,
+    "lifespan": "1.5 years",
+    "canHold": "Cold only",
+    "image": "https://via.placeholder.com/150x200?text=ChillMate+Frost"
+  },
+  {
+    "id": 5,
+    "name": "SteelFlow Elite",
+    "capacity": "1.2 L",
+    "material": "Stainless",
+    "price": 25,
+    "color": "Silver",
+    "weight": 420,
+    "lifespan": "6 years",
+    "canHold": "Hot & Cold",
+    "image": "https://via.placeholder.com/150x200?text=SteelFlow+Elite"
+  },
+  {
+    "id": 6,
+    "name": "FreshCarry Go",
+    "capacity": "400 ml",
+    "material": "Plastic",
+    "price": 4,
+    "color": "Green",
+    "weight": 110,
+    "lifespan": "1 year",
+    "canHold": "Cold only",
+    "image": "https://via.placeholder.com/150x200?text=FreshCarry+Go"
+  },
+  {
+    "id": 7,
+    "name": "ThermoHydra Max",
+    "capacity": "1.5 L",
+    "material": "Stainless",
+    "price": 30,
+    "color": "Red",
+    "weight": 480,
+    "lifespan": "7 years",
+    "canHold": "Hot & Cold",
+    "image": "https://via.placeholder.com/150x200?text=ThermoHydra+Max"
+  },
+  {
+    "id": 8,
+    "name": "PureGlass Urban",
+    "capacity": "700 ml",
+    "material": "Glass",
+    "price": 15,
+    "color": "Clear",
+    "weight": 390,
+    "lifespan": "4 years",
+    "canHold": "Cold only",
+    "image": "https://via.placeholder.com/150x200?text=PureGlass+Urban"
+  },
+  {
+    "id": 9,
+    "name": "SportyWave Active",
+    "capacity": "800 ml",
+    "material": "Plastic",
+    "price": 10,
+    "color": "Orange",
+    "weight": 160,
+    "lifespan": "2 years",
+    "canHold": "Cold only",
+    "image": "https://via.placeholder.com/150x200?text=SportyWave+Active"
+  },
+  {
+    "id": 10,
+    "name": "CoolSip Flex",
+    "capacity": "650 ml",
+    "material": "Silicone",
+    "price": 12,
+    "color": "Purple",
+    "weight": 180,
+    "lifespan": "3 years",
+    "canHold": "Hot & Cold",
+    "image": "https://via.placeholder.com/150x200?text=CoolSip+Flex"
+  }
+]
